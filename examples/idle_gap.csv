@@ -1,0 +1,4 @@
+# Includes a period where the CPU sits idle between arrivals
+A1,Sensor Read,0,2,1
+A2,Telemetry Upload,5,3,2
+A3,Firmware Check,6,1,1

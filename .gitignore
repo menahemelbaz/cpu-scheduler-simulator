@@ -1,0 +1,6 @@
+build/
+scheduler
+*.o
+.DS_Store
+.vscode/
+.idea/

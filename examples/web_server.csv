@@ -1,0 +1,6 @@
+# name,description,arrival,burst,priority (lower number = higher priority)
+W1,Accept TLS Handshake,0,2,3
+W2,Render Dashboard Page,1,5,2
+W3,Write Access Log,2,1,4
+W4,Serve Static Asset,3,2,1
+W5,Run Cache Warmup,9,3,5

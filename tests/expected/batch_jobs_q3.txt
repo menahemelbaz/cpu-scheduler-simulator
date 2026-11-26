@@ -1,0 +1,71 @@
+══════════════════════════════════════════════
+>> Scheduler Mode : FCFS
+>> Engine Status  : Initialized
+──────────────────────────────────────────────
+
+0 → 6: J1 Running Compile Kernel Module.
+6 → 9: J2 Running Resize Images.
+9 → 11: J3 Running Backup Database.
+11 → 15: J4 Running Index Search Corpus.
+
+──────────────────────────────────────────────
+>> Engine Status  : Completed
+>> Summary        :
+   └─ Average Waiting Time : 4.50 time units
+>> End of Report
+══════════════════════════════════════════════
+
+══════════════════════════════════════════════
+>> Scheduler Mode : SJF
+>> Engine Status  : Initialized
+──────────────────────────────────────────────
+
+0 → 6: J1 Running Compile Kernel Module.
+6 → 8: J3 Running Backup Database.
+8 → 11: J2 Running Resize Images.
+11 → 15: J4 Running Index Search Corpus.
+
+──────────────────────────────────────────────
+>> Engine Status  : Completed
+>> Summary        :
+   └─ Average Waiting Time : 4.25 time units
+>> End of Report
+══════════════════════════════════════════════
+
+══════════════════════════════════════════════
+>> Scheduler Mode : Priority
+>> Engine Status  : Initialized
+──────────────────────────────────────────────
+
+0 → 6: J1 Running Compile Kernel Module.
+6 → 8: J3 Running Backup Database.
+8 → 12: J4 Running Index Search Corpus.
+12 → 15: J2 Running Resize Images.
+
+──────────────────────────────────────────────
+>> Engine Status  : Completed
+>> Summary        :
+   └─ Average Waiting Time : 4.50 time units
+>> End of Report
+══════════════════════════════════════════════
+
+══════════════════════════════════════════════
+>> Scheduler Mode : Round Robin
+>> Engine Status  : Initialized
+──────────────────────────────────────────────
+
+0 → 3: J1 Running Compile Kernel Module.
+3 → 6: J2 Running Resize Images.
+6 → 8: J3 Running Backup Database.
+8 → 11: J1 Running Compile Kernel Module.
+11 → 14: J4 Running Index Search Corpus.
+14 → 15: J4 Running Index Search Corpus.
+
+──────────────────────────────────────────────
+>> Engine Status  : Completed
+>> Summary        :
+   └─ Total Turnaround Time : 15 time units
+
+>> End of Report
+══════════════════════════════════════════════
+
